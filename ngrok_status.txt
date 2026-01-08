@@ -1,0 +1,7 @@
+
+NGROK URL: https://0a09a7d2a12e.ngrok-free.app
+Timestamp: 2026-01-08 12:03:27.432914
+Audio files: 81
+Factory PID: 20794
+20834
+1563520
